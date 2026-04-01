@@ -13,6 +13,7 @@ import {
 } from 'react-native-safe-area-context';
 
 //sample
+//sample1
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
 
