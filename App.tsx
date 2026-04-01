@@ -14,6 +14,8 @@ import {
 
 //sample
 //sample1
+//sample2
+
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
 
